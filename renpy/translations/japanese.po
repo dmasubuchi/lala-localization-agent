@@ -1,0 +1,105 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LALA Ren'Py Translation\n"
+"Report-Msgid-Bugs-To: admin@localhost\n"
+"POT-Creation-Date: 2025-10-31 00:00+0000\n"
+"PO-Revision-Date: 2025-10-31 00:00+0000\n"
+"Last-Translator: LALA System <noreply@localhost>\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Alex heads to the university library."
+msgstr "アレックスは大学図書館へ向かいます。"
+
+msgid "Alex walks home, thinking about the day's events."
+msgstr "アレックスは家路を歩きながら、その日の出来事に思いを巡らせた。"
+
+msgid "And so, their conversation continued late into the afternoon..."
+msgstr "そして、彼らの会話は午後遅くまで続きました"
+
+msgid "Continue talking with friends"
+msgstr "友達と語り続けようよ！"
+
+msgid "Excuse me, students."
+msgstr "すみません、皆さん。"
+
+msgid "Go to the library"
+msgstr "図書館に行きましょう"
+
+msgid "Head home"
+msgstr "帰ってください"
+
+msgid "Hello! My name is Alex."
+msgstr "こんにちは！私はアレックスです。"
+
+msgid "Hey Alex! Long time no see!"
+msgstr "アレックスさん！久しぶりですね！"
+
+msgid "How have you been?"
+msgstr "お元気ですか？"
+
+msgid "I hope I'm not interrupting your conversation."
+msgstr "お邪魔していますか？"
+
+msgid "I think I'll head home for today."
+msgstr "今日、家に帰ります。"
+
+msgid "I'd love to hear more about your project, Sam."
+msgstr "サムさんのプロジェクトについてもっと詳しく教えていただけますか？"
+
+msgid "I'm so excited to be here!"
+msgstr "ここにいるのがとても楽しみなんです！"
+
+msgid "I've been great, thanks for asking!"
+msgstr "とても順調でした、お尋ねくださってありがとうございます！"
+
+msgid "Not at all, Professor! Please join us."
+msgstr "全く構いません、先生！どうぞお気軽にお越しください。"
+
+msgid "Pretty good! I've been working on an interesting project."
+msgstr "とても良くできました！興味深いプロジェクトに取り組んでいます。"
+
+msgid "See? I told you it was good!"
+msgstr "見てごらん！おっしゃっていたの、とても良いのよ！"
+
+msgid "Sure! It's about localization technology..."
+msgstr "もちろんです！ローカリゼーション技術についてです。"
+
+msgid "Thank you so much! I really appreciate your guidance."
+msgstr "ありがとうございます！ご指導を頂けることに対して大変感謝しています。"
+
+msgid "Thank you. I wanted to discuss your research proposal."
+msgstr "ありがとうございます。あなたの研究計画についてご相談させていただきたかったのですが。"
+
+msgid "The End (Continue Path)"
+msgstr "終了（続行します）"
+
+msgid "The End (Home Path)"
+msgstr "終わり（ホームパス）"
+
+msgid "The End (Library Path)"
+msgstr "終わり（図書館の道）"
+
+msgid ""
+"This is a sample visual novel to demonstrate the AI-powered translation "
+"pipeline."
+msgstr "これはAIを活用した翻訳パイプラインを示すためのサンプルビジュアルノベルです。"
+
+msgid "Time to do some research!"
+msgstr "研究を始める時です！"
+
+msgid "Welcome to LALA Localization Demo!"
+msgstr "ようこそLALAローカリゼーションデモへ！"
+
+msgid "What about you, Sam?"
+msgstr "サムちゃん、どうさ BusinessException occurred: TextTranslationError"
+
+msgid "What should Alex do next?"
+msgstr "アレックスは次に何をすればよいですか？"
+
+msgid "Your work shows great promise and attention to detail."
+msgstr "お仕事は大変な可能性を秘めており、細かいところまで丁寧にされていますね。"

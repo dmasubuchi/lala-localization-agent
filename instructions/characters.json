@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Narrator",
+    "honorific_level": "polite",
+    "emotion_style": "expressive",
+    "description": "ナレーター・システムメッセージ",
+    "notes": "丁寧で中立的なトーン"
+  },
+  {
+    "name": "Protagonist",
+    "honorific_level": "polite",
+    "emotion_style": "expressive",
+    "description": "主人公",
+    "notes": "プレイヤーの分身として適度な敬語"
+  },
+  {
+    "name": "Friend",
+    "honorific_level": "casual",
+    "emotion_style": "expressive",
+    "description": "友人キャラクター",
+    "notes": "カジュアルで親しみやすい口調"
+  },
+  {
+    "name": "Elder",
+    "honorific_level": "very_polite",
+    "emotion_style": "subtle",
+    "description": "年配・目上キャラクター",
+    "notes": "非常に丁寧で落ち着いた表現"
+  }
+]

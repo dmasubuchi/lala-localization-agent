@@ -1,0 +1,16 @@
+# Core dependencies
+polib==1.2.0                # PO file manipulation for Ren'Py translation extraction/insertion
+requests==2.31.0            # HTTP client for Weblate API integration
+pyyaml==6.0.1               # YAML parsing for glossary.yaml configuration
+
+# Google ADK (Agent Development Kit)
+# Install from GitHub main branch for latest offline features
+# git+https://github.com/google/adk-python.git@main
+
+# Ollama Python client (for LLM agent integration)
+ollama==0.1.8               # Python client for Ollama local LLM server
+
+# Optional: Development tools
+pytest==7.4.3               # Unit testing framework
+black==23.12.1              # Code formatting
+ruff==0.1.9                 # Fast Python linter

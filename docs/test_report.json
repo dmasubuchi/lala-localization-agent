@@ -1,0 +1,57 @@
+{
+  "timestamp": "2025-11-07T13:36:09.660803",
+  "total": 8,
+  "passed": 4,
+  "failed": 4,
+  "success_rate": 50.0,
+  "results": [
+    {
+      "id": "TC-01",
+      "description": "Set honorific level to casual",
+      "status": "PASSED",
+      "value": "casual"
+    },
+    {
+      "id": "TC-02",
+      "description": "Set honorific level to polite",
+      "status": "PASSED",
+      "value": "polite"
+    },
+    {
+      "id": "TC-03",
+      "description": "Set honorific level to very formal",
+      "status": "FAILED",
+      "reason": "Unexpected value: polite"
+    },
+    {
+      "id": "TC-04",
+      "description": "Set emotion style to subtle",
+      "status": "PASSED",
+      "value": "subtle"
+    },
+    {
+      "id": "TC-05",
+      "description": "Set emotion style to expressive",
+      "status": "PASSED",
+      "value": "expressive"
+    },
+    {
+      "id": "TC-06",
+      "description": "Set emotion style to exaggerated",
+      "status": "FAILED",
+      "reason": "Unexpected value: expressive"
+    },
+    {
+      "id": "TC-07",
+      "description": "Add cultural term to glossary",
+      "status": "FAILED",
+      "reason": "Unexpected value: None"
+    },
+    {
+      "id": "TC-08",
+      "description": "Update cultural term in glossary",
+      "status": "FAILED",
+      "reason": "Unexpected value: None"
+    }
+  ]
+}
